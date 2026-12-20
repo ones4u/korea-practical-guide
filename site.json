@@ -1,0 +1,31 @@
+{
+  "name": "Korea Practical Guide",
+  "initials": "KP",
+  "title": "Korea Practical Guide — transport, payments, KTX and tax refunds for visitors",
+  "tagline": "Plain-English field guides for visitors to Korea, checked against official sources.",
+  "description": "Original English guides for visitors to Korea: AREX airport rail, the Climate Card short-term pass, T-money and WOWPASS, KTX fares after the SRT merger, K-ETA and the 2026/27 tax refund rules — with official sources and a checked date.",
+  "author": "Korea Practical Guide",
+  "email": "frise4u@gmail.com",
+  "domain": "ones4u.github.io/korea-practical-guide",
+  "base_path": "/korea-practical-guide",
+  "ga4_id": "",
+  "logo_text": "Korea Practical Guide",
+  "eyebrow": "Seoul · Transport · Payments · Entry",
+  "headline": "Korea, worked out before you land.",
+  "subheadline": "AREX fares, the rebuilt Seoul Climate Card, T-money and WOWPASS, KTX after the SRT merger, K-ETA and the 15,000-won tax refund — official 2026/27 figures, checked 21 December 2026.",
+  "footer_note": "Korea Practical Guide is an independent, non-commercial test edition. It is not legal, immigration or tax advice. Fares, fees and entry rules change — confirm on the official page linked in each guide before you travel.",
+  "disclosure_short": "This site carries no advertising or affiliate links. It is funded by no one; see the affiliate disclosure.",
+  "colors": {
+    "accent": "#1d4e89",
+    "accent_2": "#c0392b",
+    "paper": "#fcfdfd",
+    "surface": "#eef3f8",
+    "ink": "#16202a",
+    "muted": "#566371",
+    "line": "#d8e1ea"
+  },
+  "nav_pages": [
+    {"slug": "about", "label": "About"},
+    {"slug": "contact", "label": "Contact"}
+  ]
+}
