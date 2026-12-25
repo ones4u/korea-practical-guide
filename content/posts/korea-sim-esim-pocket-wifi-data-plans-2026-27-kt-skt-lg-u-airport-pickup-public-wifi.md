@@ -96,7 +96,7 @@ For a solo traveller with an eSIM-capable phone, a 7-day eSIM at KRW 35,000 is c
 | LG U+ counter, Incheon Terminal 2 (1F arrivals) | SIM, eSIM pickup, router | Gate 3 24 hours; Gate 8 06:00–22:00 |
 | LG U+ counter, Gimpo (1F arrivals) | SIM, eSIM pickup, router | Gate 1 06:30–23:00 (hours follow flight schedules) |
 | SK Telecom roaming centre | eSIM, SIM, passport verification | Online purchase or airport roaming centre; airports listed on skroaming.com |
-| Convenience stores (CU, GS25, 7-Eleven, Emart24) | Physical USIM cards | Stock varies by branch (Korea Tourism Organization); airport CU and 7-Eleven branches in Seoul and Busan carry them |
+| Convenience stores (CU, GS25, 7-Eleven, Emart24) | Physical USIM cards | Stock varies by branch (Korea Tourism Organization); Incheon Airport 7-Eleven and CU, plus limited 7-Eleven branches in Myeong-dong, Dongdaemun, Jongno and Haeundae (Incheon city tourism page) |
 | Online (kt.com, skroaming.com, lguplus.com, krsim.net) | eSIM and SIM reservation | Buy before you fly, scan the QR code, or collect at the airport counter with your passport |
 
 Incheon International Airport has offered free WiFi throughout the terminals since September 2008; look for the SSID **AIRPORTWIFI**. Outside the airport, Korea Tourism Organization points to free public WiFi at subway and train stations, bus stops and public buildings (wififree.kr). Note that free public WiFi is fine for maps and messages but is not a substitute for a data plan if you need to book, pay or call.
