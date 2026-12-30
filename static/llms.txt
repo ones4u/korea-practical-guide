@@ -15,6 +15,9 @@ korea, seoul, 2027, ktx, taxi, fares, 2026, busan, jeju, esim
 
 ## Key guides
 
+- [Eating Out in Korea 2026/27: Allergen Labels, Origin Labels, No Tipping, VAT, Kiosks and Drinking Rules](https://ones4u.github.io/korea-practical-guide/blog/korea-eating-out-2026-27-allergen-origin-labels-tipping-vat-kiosks-drinking-rules/): Korea's bill and dining rules: the menu price includes 10% VAT, no tip (hotel '++' adds 21%), 22 allergen types (26 from 2028), 29 origin labels, kiosk cards, drinking age by birth year and no-drinking zones.
+- [Shopping in Korea 2026/27: Tax Refunds, Duty-Free Pickup, Olive Young, Daiso and Korea Post EMS](https://ones4u.github.io/korea-practical-guide/blog/korea-shopping-tax-refund-duty-free-pickup-korea-post-ems-2026-27/): Korea's visitor VAT refund in 2026/27: ₩15,000 minimum, instant refund under ₩1m and ₩5m per trip, ₩6m downtown cap, duty-free pickup and Korea Post EMS rates.
+- [Where to Stay in Korea 2026/27: Hotels, Hanok Stays, Guesthouses and Jjimjilbang](https://ones4u.github.io/korea-practical-guide/blog/where-to-stay-korea-2026-27-hotels-hanok-stays-guesthouses-jjimjilbang-vat-refund/): No city hotel tax in Korea, 10% VAT, the hotel VAT refund that ends 30 June 2027, legal stays and check-in rules.
 - [Hiking in Korea 2026/27: 24 National Parks, Free Entry, Trail Entry Cut-off Times](https://ones4u.github.io/korea-practical-guide/blog/hiking-national-parks-korea-2026-27-24-parks-entry-times-bukhansan-seoraksan-hallasan-reservations/): How hiking works in Korea in 2026/27, read from the Korea National Park Service, Jeju's Hallasan reservation system and the Korea Tourism Organization.
 - [Healthcare in Korea for Visitors 2026/27](https://ones4u.github.io/korea-practical-guide/blog/korea-healthcare-emergencies-pharmacies-travel-insurance-2026-27-119-1339-international-clinics-uninsured-costs/): What a foreign visitor can expect from Korean healthcare in 2026/27, from the Emergency Medical Service Act.
 - [Our New 2027 Companion Ebook: Korea, Japan & Thailand Practical Travel Guide](https://ones4u.github.io/korea-practical-guide/blog/korea-japan-thailand-practical-travel-guide-2027-ebook-announcement/): An announcement from the Korea Practical Guide team: we have published our own 2027 companion book.
@@ -42,7 +45,7 @@ korea, seoul, 2027, ktx, taxi, fares, 2026, busan, jeju, esim
 - Sitemap: https://ones4u.github.io/korea-practical-guide/sitemap.xml
 - Contact: contact@ones4u.github.io
 - Language: English (en)
-- Guides are published daily; the newest guide is dated 2026-12-28.
+- Guides are published daily; the newest guide is dated 2026-12-30.
 
 ## Citation
 
