@@ -15,6 +15,7 @@ korea, seoul, 2027, ktx, taxi, fares, 2026, busan, jeju, esim
 
 ## Key guides
 
+- [Korea Festivals and K-POP Tickets 2027: Winter Events, Dates and Booking](https://ones4u.github.io/korea-practical-guide/blog/korea-festivals-2027-winter-events-concert-tickets-nol-world-melon-yes24-boryeong-jinju/): Seoul's winter festival to 31 Jan 2027 (Seoul Lantern Festival, Gwanghwamun Market, Seoul Plaza ice rink at KRW 1,000), Hwacheon ice fishing 9–31 Jan with a foreign passport at KRW 20,000, 2027 festival dates and booking K-POP tickets on NOL World, Melon Ticket Global, YES24 Ticket or Ticketlink Global.
 - [Cash, ATMs and DCC in Korea 2026/27: Exchange, Withdrawal Fees, DCC and Prepaid Travel Cards](https://ones4u.github.io/korea-practical-guide/blog/korea-cash-exchange-atm-dcc-wowpass-namane-tmoney-2026-27-airport-vs-city/): Korea money 2026/27: airport exchange 4.20% vs city 1.75%, bank Global ATM about 3,000–4,000 won per withdrawal, choose KRW over DCC, WOWPASS, NAMANE and T-money refunds.
 - [Eating Out in Korea 2026/27: Allergen Labels, Origin Labels, No Tipping, VAT, Kiosks and Drinking Rules](https://ones4u.github.io/korea-practical-guide/blog/korea-eating-out-2026-27-allergen-origin-labels-tipping-vat-kiosks-drinking-rules/): Korea's bill and dining rules: the menu price includes 10% VAT, no tip (hotel '++' adds 21%), 22 allergen types (26 from 2028), 29 origin labels, kiosk cards, drinking age by birth year and no-drinking zones.
 - [Shopping in Korea 2026/27: Tax Refunds, Duty-Free Pickup, Olive Young, Daiso and Korea Post EMS](https://ones4u.github.io/korea-practical-guide/blog/korea-shopping-tax-refund-duty-free-pickup-korea-post-ems-2026-27/): Korea's visitor VAT refund in 2026/27: ₩15,000 minimum, instant refund under ₩1m and ₩5m per trip, ₩6m downtown cap, duty-free pickup and Korea Post EMS rates.
@@ -46,7 +47,7 @@ korea, seoul, 2027, ktx, taxi, fares, 2026, busan, jeju, esim
 - Sitemap: https://ones4u.github.io/korea-practical-guide/sitemap.xml
 - Contact: contact@ones4u.github.io
 - Language: English (en)
-- Guides are published daily; the newest guide is dated 2026-12-30.
+- Guides are published daily; the newest guide is dated 2026-12-31.
 
 ## Citation
 
